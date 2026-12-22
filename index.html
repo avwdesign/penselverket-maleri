@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penselverket Måleri – målare i Stockholm med fast pris</title>
+  <meta name="description" content="Målning, tapetsering, fasad och snickerier i Stockholm. Kostnadsfritt hembesök, fast pris i skrift och ROT-avdraget direkt på fakturan.">
+  <!-- Konceptprojekt: sidan ska inte synas i Google förrän den används av en riktig firma -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://avwdesign.github.io/penselverket-maleri/">
+  <meta name="theme-color" content="#22303a">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Penselverket Måleri – målare i Stockholm">
+  <meta property="og:description" content="Kostnadsfritt hembesök, fast pris i skrift och ROT-avdraget direkt på fakturan.">
+  <meta property="og:image" content="https://avwdesign.github.io/penselverket-maleri/images/og.jpg">
+  <!-- Roberts: ladda det som syns först (hero-foto och rubriktypsnitt) innan resten -->
+  <link rel="preload" href="images/hero-1280.jpg" as="image" imagesrcset="images/hero-500.jpg 500w, images/hero-1280.jpg 1280w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
+  <link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script src="script.js?v=1" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HousePainter",
+    "name": "Penselverket Måleri",
+    "description": "Konceptprojekt: påhittad målerifirma med exempeluppgifter.",
+    "url": "https://avwdesign.github.io/penselverket-maleri/",
+    "image": "https://avwdesign.github.io/penselverket-maleri/images/og.jpg",
+    "telephone": "+46701740633",
+    "email": "kontakt@penselverket.example",
+    "priceRange": "från 750 kr",
+    "address": { "@type": "PostalAddress", "streetAddress": "Exempelgatan 8", "postalCode": "116 43", "addressLocality": "Stockholm", "addressCountry": "SE" },
+    "areaServed": ["Stockholm", "Solna", "Sundbyberg", "Nacka", "Lidingö"],
+    "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "16:00" }]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<p class="demo-bar">Konceptprojekt: påhittad målerifirma med exempelpriser och platshållare. <a href="https://avwdesign.github.io/sv/">Byggd av AvW Design</a></p>
+
+<!-- Meny: krymper och får mörk bakgrund när man scrollar (egen variant för den här sidan) -->
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Penselverket Måleri, till toppen">
+      <img src="images/logo.svg" width="40" height="40" alt="">
+      <span>Penselverket<small>Måleri · Stockholm</small></span>
+    </a>
+    <nav id="meny" aria-label="Huvudmeny">
+      <ul>
+        <li><a href="#tjanster">Tjänster &amp; priser</a></li>
+        <li><a href="#jobb">Jobb</a></li>
+        <li><a href="#om">Om oss</a></li>
+        <li><a href="#fragor">Frågor</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <a class="btn btn-main nav-book" href="#boka">Boka hembesök</a>
+    </nav>
+    <a class="phone" href="tel:+46701740633">070-174 06 33</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="meny"><span class="bars" aria-hidden="true"></span><span class="menu-txt">Meny</span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO: vad, var, för vem och nästa steg (Krug, Miller) -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Målare i Stockholm som lämnar ditt hem <em>finare än vi fick det.</em></h1>
+      <p class="lead">Invändig målning, tapetsering, fasad och snickerier. Du får ett kostnadsfritt hembesök, ett fast pris i skrift och ROT-avdraget direkt på fakturan.</p>
+      <div class="actions">
+        <a class="btn btn-main btn-lg" href="#boka">Boka kostnadsfritt hembesök</a>
+        <a class="btn btn-line btn-lg" href="#tjanster">Se priser</a>
+      </div>
+      <ul class="proof">
+        <li>Målning av rum från <strong>6&nbsp;900&nbsp;kr</strong></li>
+        <li>F-skatt och ansvarsförsäkring</li>
+        <li>Svar inom en arbetsdag</li>
+      </ul>
+    </div>
+    <figure class="hero-photo">
+      <img src="images/hero-1280.jpg" srcset="images/hero-500.jpg 500w, images/hero-1280.jpg 1280w" sizes="(min-width: 960px) 50vw, 100vw" width="1280" height="981" alt="Två målare i arbetskläder målar en ljus putsfasad, med stege och skyddsduk på marken" fetchpriority="high">
+      <figcaption class="credit">Illustrativt foto: <a href="https://commons.wikimedia.org/wiki/File:Anstreicher_01_(fcm).jpg">Frank C. Müller</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- SNABB INFO: så går ett uppdrag till, som en färgkarta (Miller: visa planen) -->
+<section class="deck-sec" aria-labelledby="deck-h">
+  <div class="wrap">
+    <h2 id="deck-h" class="sec-title">Så går det till</h2>
+    <ol class="deck">
+      <li class="chip c-rust"><span class="chip-color" aria-hidden="true"></span><h3>Hembesök</h3><p>Vi tittar på ytorna, mäter och pratar kulör. Kostnadsfritt.</p></li>
+      <li class="chip c-ochre"><span class="chip-color" aria-hidden="true"></span><h3>Fast pris</h3><p>Offert i skrift inom tre arbetsdagar, med ROT-avdraget uträknat.</p></li>
+      <li class="chip c-sage"><span class="chip-color" aria-hidden="true"></span><h3>Målning</h3><p>Vi täcker golv och möbler, och städar efter oss varje dag.</p></li>
+      <li class="chip c-slate"><span class="chip-color" aria-hidden="true"></span><h3>Slutbesiktning</h3><p>Vi går igenom allt tillsammans. Du betalar när du är nöjd.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- TJÄNSTER OCH PRISER: lista med linjer, inte kort (Crestodina: svara på "vad kostar det?") -->
+<section class="services" id="tjanster" aria-labelledby="tj-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="tj-h" class="sec-title">Tjänster och priser</h2>
+      <p>Exempelpriser inklusive moms och material, före ROT-avdrag. Exakt pris får du efter hembesöket.</p>
+    </div>
+    <ul class="price-list">
+      <li>
+        <span class="sw" style="--sw:#a4492e" aria-hidden="true"></span>
+        <div class="pl-text"><h3>Målning av rum</h3><p>Väggar och tak i ett rum upp till 15&nbsp;m², med spackling av mindre skador.</p></div>
+        <p class="pl-price"><strong>från 6&nbsp;900&nbsp;kr</strong><span>per rum</span></p>
+        <a class="pl-link" href="#boka" data-tjanst="Målning av rum">Boka hembesök<span class="sr"> för målning av rum</span></a>
+      </li>
+      <li>
+        <span class="sw" style="--sw:#c9973f" aria-hidden="true"></span>
+        <div class="pl-text"><h3>Tapetsering</h3><p>Vi tar ner gammal tapet, gör underarbetet och sätter upp den nya.</p></div>
+        <p class="pl-price"><strong>från 7&nbsp;900&nbsp;kr</strong><span>per rum, tapet tillkommer</span></p>
+        <a class="pl-link" href="#boka" data-tjanst="Tapetsering">Boka hembesök<span class="sr"> för tapetsering</span></a>
+      </li>
+      <li>
+        <span class="sw" style="--sw:#8a9a84" aria-hidden="true"></span>
+        <div class="pl-text"><h3>Snickerier och dörrar</h3><p>Lister, foder och dörrar slipas, spacklas och lackas.</p></div>
+        <p class="pl-price"><strong>från 1&nbsp;200&nbsp;kr</strong><span>per dörr</span></p>
+        <a class="pl-link" href="#boka" data-tjanst="Snickerier och dörrar">Boka hembesök<span class="sr"> för snickerier och dörrar</span></a>
+      </li>
+      <li>
+        <span class="sw" style="--sw:#7f969f" aria-hidden="true"></span>
+        <div class="pl-text"><h3>Köksluckor</h3><p>Avfettning, slipning och sprutlackering i den kulör du väljer.</p></div>
+        <p class="pl-price"><strong>från 750&nbsp;kr</strong><span>per lucka</span></p>
+        <a class="pl-link" href="#boka" data-tjanst="Köksluckor">Boka hembesök<span class="sr"> för köksluckor</span></a>
+      </li>
+      <li>
+        <span class="sw" style="--sw:#e2c47a" aria-hidden="true"></span>
+        <div class="pl-text"><h3>Fasadmålning</h3><p>Tvätt, skrapning och två strykningar på trä- eller putsfasad.</p></div>
+        <p class="pl-price"><strong>från 320&nbsp;kr</strong><span>per m² fasad</span></p>
+        <a class="pl-link" href="#boka" data-tjanst="Fasadmålning">Boka hembesök<span class="sr"> för fasadmålning</span></a>
+      </li>
+      <li>
+        <span class="sw" style="--sw:#22303a" aria-hidden="true"></span>
+        <div class="pl-text"><h3>Fönsterrenovering</h3><p>Skrapning, ny kitt och linoljefärg på äldre fönster.</p></div>
+        <p class="pl-price"><strong>från 3&nbsp;900&nbsp;kr</strong><span>per fönster</span></p>
+        <a class="pl-link" href="#boka" data-tjanst="Fönsterrenovering">Boka hembesök<span class="sr"> för fönsterrenovering</span></a>
+      </li>
+    </ul>
+    <p class="note">ROT-avdraget gäller arbetskostnaden och dras direkt på fakturan. Kontrollera aktuella regler hos Skatteverket.</p>
+  </div>
+</section>
+
+<!-- JOBB: före/efter + foton. Ärligt märkta (Konsumentverket: inga påhittade referenser) -->
+<section class="work" id="jobb" aria-labelledby="jobb-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="jobb-h" class="sec-title">Jobb vi gör</h2>
+      <p>Fotona är illustrativa bilder från Wikimedia Commons och visar inte jobb gjorda av Penselverket. Byt mot egna foton innan sidan används på riktigt.</p>
+    </div>
+    <div class="work-grid">
+      <figure class="ba">
+        <div class="ba-frame" style="--pos:50%">
+          <img src="images/fore.svg" width="1200" height="800" alt="Före: sliten vägg med sprickor och fläckar" loading="lazy">
+          <img class="ba-after" src="images/efter.svg" width="1200" height="800" alt="Efter: samma vägg slät och nymålad i dimblå kulör" loading="lazy">
+          <span class="ba-tag ba-tag-l" aria-hidden="true">Före</span>
+          <span class="ba-tag ba-tag-r" aria-hidden="true">Efter</span>
+          <span class="ba-line" aria-hidden="true"></span>
+        </div>
+        <label class="ba-label" for="ba-range">Dra för att jämföra före och efter</label>
+        <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50">
+        <figcaption>Vardagsrum: spackling, slipning och två strykningar. <span class="muted">Illustration.</span></figcaption>
+      </figure>
+      <figure class="ph ph-a">
+        <img src="images/galleri-fasad.jpg" width="960" height="650" alt="Målare på stege framför ett tegelhus med vita fönsteromfattningar" loading="lazy">
+        <figcaption>Fasad och fönsteromfattningar <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:ZZP_Groep_Leiden_(14490283179).jpg">FaceMePLS</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+      </figure>
+      <figure class="ph ph-b">
+        <img src="images/galleri-fonster.jpg" width="960" height="1280" alt="Målare på stege målar runt ett vitt fönster på en mörk träfasad" loading="lazy">
+        <figcaption>Fönster på träfasad <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Painting_around_the_window_-_Mid-City_New_Orleans,_April_2020.jpg">Bart Everson</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+      </figure>
+      <figure class="ph ph-c">
+        <img src="images/galleri-roller.jpg" width="960" height="720" alt="Roller som målar en grå vägg vit" loading="lazy">
+        <figcaption>Invändig målning <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:203_365_Painting_the_basement._(35705667550).jpg">David Mulder</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- OM OSS: vem, var, och vad som alltid ingår -->
+<section class="about" id="om" aria-labelledby="om-h">
+  <div class="wrap about-grid">
+    <figure class="about-photo">
+      <img src="images/om.jpg" width="960" height="960" alt="Målare stryker en vägg i ett rum där möbler och golv är täckta med plast" loading="lazy">
+      <figcaption class="credit">Illustrativt foto: <a href="https://commons.wikimedia.org/wiki/File:Heimwerker_-_Maler_(DIY)_01.jpg">Oxfordian Kissuth</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+    </figure>
+    <div class="about-text">
+      <h2 id="om-h" class="sec-title">Om oss</h2>
+      <p class="lead">Penselverket är en målerifirma i Stockholm med egna anställda målare. Vi tar uppdrag i lägenheter, villor och bostadsrättsföreningar i Stockholm, Solna, Sundbyberg, Nacka och Lidingö.</p>
+      <p>Samma arbetsledare har hand om ditt jobb från hembesöket till slutbesiktningen. Du vet alltid vem du ska ringa.</p>
+      <h3>Det här ingår alltid</h3>
+      <ul class="checks">
+        <li>Täckning av golv, möbler och eluttag</li>
+        <li>Kulörprov på väggen innan vi börjar</li>
+        <li>Slipning med dammsugare kopplad till maskinen</li>
+        <li>Städat när vi går för dagen</li>
+        <li>Slutbesiktning tillsammans med dig</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FRÅGOR: korta svar på det kunder brukar undra -->
+<section class="faq" id="fragor" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h" class="sec-title">Vanliga frågor</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Behöver jag flytta möblerna själv?</summary>
+        <p>Nej. Vi flyttar in möblerna mot mitten av rummet och täcker dem. Tavlor, lampor och ömtåliga saker är bra om du plockar undan innan vi kommer.</p>
+      </details>
+      <details>
+        <summary>Hur lång tid tar det att måla ett rum?</summary>
+        <p>Oftast två till tre dagar med spackling, slipning och två strykningar. Du får en tidplan i offerten.</p>
+      </details>
+      <details>
+        <summary>Hjälper ni till att välja kulör?</summary>
+        <p>Ja. Vi tar med kulörkartor till hembesöket och målar ett prov på väggen innan vi börjar, så att du ser färgen i ditt eget ljus.</p>
+      </details>
+      <details>
+        <summary>Hur fungerar ROT-avdraget?</summary>
+        <p>Avdraget gäller arbetskostnaden, inte färg och material. Vi drar av det direkt på fakturan och ansöker om resten hos Skatteverket. Kontrollera aktuella regler hos Skatteverket.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT OCH BOKNING: öppettider, kontaktuppgifter och formulär -->
+<section class="contact" id="kontakt" aria-labelledby="kontakt-h">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <h2 id="kontakt-h" class="sec-title">Kontakt och öppettider</h2>
+      <p class="lead">Ring, mejla eller boka ett hembesök i formuläret. Vi svarar inom en arbetsdag.</p>
+      <dl class="hours">
+        <div><dt>Måndag–fredag</dt><dd>07.00–16.00</dd></div>
+        <div><dt>Lördag–söndag</dt><dd>Stängt</dd></div>
+      </dl>
+      <p class="small">Jobb på kvällar och helger går att boka efter överenskommelse.</p>
+      <ul class="contact-list">
+        <li><span>Telefon</span><a href="tel:+46701740633">070-174 06 33</a></li>
+        <li><span>E-post</span><a href="mailto:kontakt@penselverket.example">kontakt@penselverket.example</a></li>
+        <li><span>Kontor</span>Exempelgatan 8, 116 43 Stockholm</li>
+        <li><span>Vi jobbar i</span>Stockholm, Solna, Sundbyberg, Nacka och Lidingö</li>
+      </ul>
+      <p class="small placeholder">Platshållare: telefon, e-post och adress byts mot firmans riktiga uppgifter.</p>
+    </div>
+
+    <form class="book" id="boka" novalidate aria-labelledby="boka-h">
+      <h3 id="boka-h">Boka kostnadsfritt hembesök</h3>
+      <p class="book-intro">Fyll i så ringer vi upp och föreslår en tid.</p>
+      <div class="integration" role="note">
+        <strong>Kräver koppling innan sidan går live.</strong>
+        Formuläret skickar inget ännu. Det behöver kopplas till en e-posttjänst, till exempel Web3Forms, eller till ett bokningssystem.
+      </div>
+      <div class="field"><label for="f-namn">Namn</label><input id="f-namn" name="namn" type="text" autocomplete="name" required><span class="err" id="f-namn-err"></span></div>
+      <div class="two">
+        <div class="field"><label for="f-tel">Telefon</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" id="f-tel-err"></span></div>
+        <div class="field"><label for="f-post">E-post <span class="opt">(valfritt)</span></label><input id="f-post" name="epost" type="email" autocomplete="email"><span class="err" id="f-post-err"></span></div>
+      </div>
+      <div class="two">
+        <div class="field"><label for="f-tjanst">Vad gäller det?</label>
+          <select id="f-tjanst" name="tjanst" required>
+            <option value="">Välj …</option>
+            <option>Målning av rum</option>
+            <option>Tapetsering</option>
+            <option>Snickerier och dörrar</option>
+            <option>Köksluckor</option>
+            <option>Fasadmålning</option>
+            <option>Fönsterrenovering</option>
+            <option>Något annat</option>
+          </select><span class="err" id="f-tjanst-err"></span></div>
+        <div class="field"><label for="f-ort">Postnummer eller ort</label><input id="f-ort" name="ort" type="text" autocomplete="postal-code" required><span class="err" id="f-ort-err"></span></div>
+      </div>
+      <div class="field"><label for="f-msg">Berätta kort om jobbet <span class="opt">(valfritt)</span></label><textarea id="f-msg" name="meddelande" rows="3"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-hp">Lämna tomt</label><input id="f-hp" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="field"><label class="consent"><input id="f-ok" name="samtycke" type="checkbox" required><span>Jag godkänner att Penselverket sparar mina uppgifter för att kunna svara mig.</span></label><span class="err" id="f-ok-err"></span></div>
+      <button class="btn btn-main btn-lg btn-full" type="submit">Skicka förfrågan</button>
+      <p class="status" id="f-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand brand-light" href="#top"><img src="images/logo.svg" width="36" height="36" alt=""><span>Penselverket<small>Måleri · Stockholm</small></span></a>
+      <p>Målning, tapetsering, fasad och snickerier i Stockholm.</p>
+    </div>
+    <nav aria-label="Sidfot">
+      <a href="#tjanster">Tjänster &amp; priser</a>
+      <a href="#jobb">Jobb</a>
+      <a href="#om">Om oss</a>
+      <a href="#fragor">Frågor</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div>
+      <p><a href="tel:+46701740633">070-174 06 33</a></p>
+      <p>Mån–fre 07.00–16.00</p>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <p>© <span id="year">2026</span> Penselverket Måleri. Konceptprojekt: påhittad firma, alla uppgifter är exempel. <a href="https://avwdesign.github.io/sv/">Byggd av AvW Design</a>.</p>
+    <p>Foton från Wikimedia Commons under Creative Commons-licenser. Fotograf och licens står vid varje bild.</p>
+  </div>
+</footer>
+
+<!-- Mobil: ring och boka syns alltid (kunskapsbasen: telefon och bokning alltid synliga) -->
+<div class="mobile-cta">
+  <a class="btn btn-line" href="tel:+46701740633">Ring</a>
+  <a class="btn btn-main" href="#boka">Boka hembesök</a>
+</div>
+</body>
+</html>
