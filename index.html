@@ -20,10 +20,10 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <!-- Roberts: ladda det som syns först (hero-foto och rubriktypsnitt) innan resten -->
-  <link rel="preload" href="images/hero-1280.webp" as="image" type="image/webp" imagesrcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w" imagesizes="(min-width: 960px) 46vw, 100vw" fetchpriority="high">
+  <link rel="preload" href="images/hero-1280.webp" as="image" type="image/webp" imagesrcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
   <link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="script.js?v=3" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -70,26 +70,26 @@
 
 <main id="main">
 
-<!-- HERO: vad, var, för vem och nästa steg (Krug, Miller) -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <h1>Målare i Stockholm som lämnar ditt hem <em>finare än vi fick det.</em></h1>
-      <p class="lead">Invändig målning, tapetsering, fasad och snickerier. Du får ett kostnadsfritt hembesök, ett fast pris i skrift och ROT-avdraget direkt på fakturan.</p>
-      <div class="actions">
-        <a class="btn btn-main btn-lg" href="#boka">Boka kostnadsfritt hembesök</a>
-        <a class="btn btn-line btn-lg" href="#tjanster">Se priser</a>
-      </div>
-      <ul class="proof">
-        <li>Målning av rum från <strong>6&nbsp;900&nbsp;kr</strong></li>
-        <li>F-skatt och ansvarsförsäkring</li>
-        <li>Svar inom en arbetsdag</li>
-      </ul>
-    </div>
-    <figure class="hero-photo">
-      <img src="images/hero-1280.webp" srcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w" sizes="(min-width: 960px) 46vw, 100vw" width="1280" height="981" alt="Två målare i arbetskläder målar en ljus putsfasad, med stege och skyddsduk på marken" fetchpriority="high">
-    </figure>
+<!-- HERO: helbild, menyn ligger genomskinlig ovanpå. Vad, var och nästa steg (Krug, Miller) -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero-media">
+    <img src="images/hero-1280.webp" srcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w" sizes="100vw" width="1280" height="981" alt="Två målare i arbetskläder målar en ljus putsfasad, med stege och skyddsduk på marken" fetchpriority="high">
   </div>
+  <div class="wrap hero-body">
+    <h1 id="hero-h">Målare i Stockholm som lämnar ditt hem <em class="brush">finare</em> än vi fick det.</h1>
+    <p class="lead">Invändig målning, tapetsering, fasad och snickerier. Kostnadsfritt hembesök och fast pris i skrift.</p>
+    <div class="actions">
+      <a class="btn btn-main btn-lg" href="#boka">Boka kostnadsfritt hembesök</a>
+      <a class="btn btn-light btn-lg" href="#tjanster">Se priser</a>
+    </div>
+  </div>
+  <!-- Fyra fakta som en färgremsa, samma färger som stegen under -->
+  <ul class="hero-strip">
+    <li class="s1"><span>Målning av rum</span>från 6&nbsp;900&nbsp;kr</li>
+    <li class="s2"><span>Offert</span>Fast pris i skrift</li>
+    <li class="s3"><span>ROT-avdrag</span>Direkt på fakturan</li>
+    <li class="s4"><span>Svar</span>Inom en arbetsdag</li>
+  </ul>
 </section>
 
 <!-- SNABB INFO: så går ett uppdrag till, som en färgkarta (Miller: visa planen) -->
@@ -97,10 +97,10 @@
   <div class="wrap">
     <h2 id="deck-h" class="sec-title">Så går det till</h2>
     <ol class="deck">
-      <li class="chip c-rust"><span class="chip-color" aria-hidden="true"></span><h3>Hembesök</h3><p>Vi tittar på ytorna, mäter och pratar kulör. Kostnadsfritt.</p></li>
-      <li class="chip c-ochre"><span class="chip-color" aria-hidden="true"></span><h3>Fast pris</h3><p>Offert i skrift inom tre arbetsdagar, med ROT-avdraget uträknat.</p></li>
-      <li class="chip c-sage"><span class="chip-color" aria-hidden="true"></span><h3>Målning</h3><p>Vi täcker golv och möbler, och städar efter oss varje dag.</p></li>
-      <li class="chip c-slate"><span class="chip-color" aria-hidden="true"></span><h3>Slutbesiktning</h3><p>Vi går igenom allt tillsammans. Du betalar när du är nöjd.</p></li>
+      <li class="chip c-rust"><h3>Hembesök</h3><p>Vi tittar på ytorna, mäter och pratar kulör. Kostnadsfritt.</p></li>
+      <li class="chip c-ochre"><h3>Fast pris</h3><p>Offert i skrift inom tre arbetsdagar, med ROT-avdraget uträknat.</p></li>
+      <li class="chip c-sage"><h3>Målning</h3><p>Vi täcker golv och möbler, och städar efter oss varje dag.</p></li>
+      <li class="chip c-slate"><h3>Slutbesiktning</h3><p>Vi går igenom allt tillsammans. Du betalar när du är nöjd.</p></li>
     </ol>
   </div>
 </section>
@@ -115,32 +115,32 @@
     <ul class="price-list">
       <li>
         <div class="pl-text"><h3>Målning av rum</h3><p>Väggar och tak i ett rum upp till 15&nbsp;m², med spackling av mindre skador.</p></div>
-        <p class="pl-price"><strong>från 6&nbsp;900&nbsp;kr</strong><span>per rum</span></p>
+        <p class="pl-price"><small>från</small> <strong>6&nbsp;900&nbsp;kr</strong><span>per rum</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Målning av rum">Boka hembesök<span class="sr"> för målning av rum</span></a>
       </li>
       <li>
         <div class="pl-text"><h3>Tapetsering</h3><p>Vi tar ner gammal tapet, gör underarbetet och sätter upp den nya.</p></div>
-        <p class="pl-price"><strong>från 7&nbsp;900&nbsp;kr</strong><span>per rum, tapet tillkommer</span></p>
+        <p class="pl-price"><small>från</small> <strong>7&nbsp;900&nbsp;kr</strong><span>per rum, tapet tillkommer</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Tapetsering">Boka hembesök<span class="sr"> för tapetsering</span></a>
       </li>
       <li>
         <div class="pl-text"><h3>Snickerier och dörrar</h3><p>Lister, foder och dörrar slipas, spacklas och lackas.</p></div>
-        <p class="pl-price"><strong>från 1&nbsp;200&nbsp;kr</strong><span>per dörr</span></p>
+        <p class="pl-price"><small>från</small> <strong>1&nbsp;200&nbsp;kr</strong><span>per dörr</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Snickerier och dörrar">Boka hembesök<span class="sr"> för snickerier och dörrar</span></a>
       </li>
       <li>
         <div class="pl-text"><h3>Köksluckor</h3><p>Avfettning, slipning och sprutlackering i den kulör du väljer.</p></div>
-        <p class="pl-price"><strong>från 750&nbsp;kr</strong><span>per lucka</span></p>
+        <p class="pl-price"><small>från</small> <strong>750&nbsp;kr</strong><span>per lucka</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Köksluckor">Boka hembesök<span class="sr"> för köksluckor</span></a>
       </li>
       <li>
         <div class="pl-text"><h3>Fasadmålning</h3><p>Tvätt, skrapning och två strykningar på trä- eller putsfasad.</p></div>
-        <p class="pl-price"><strong>från 320&nbsp;kr</strong><span>per m² fasad</span></p>
+        <p class="pl-price"><small>från</small> <strong>320&nbsp;kr</strong><span>per m² fasad</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Fasadmålning">Boka hembesök<span class="sr"> för fasadmålning</span></a>
       </li>
       <li>
         <div class="pl-text"><h3>Fönsterrenovering</h3><p>Skrapning, ny kitt och linoljefärg på äldre fönster.</p></div>
-        <p class="pl-price"><strong>från 3&nbsp;900&nbsp;kr</strong><span>per fönster</span></p>
+        <p class="pl-price"><small>från</small> <strong>3&nbsp;900&nbsp;kr</strong><span>per fönster</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Fönsterrenovering">Boka hembesök<span class="sr"> för fönsterrenovering</span></a>
       </li>
     </ul>
@@ -169,15 +169,15 @@
         <figcaption>Vardagsrum: spackling, slipning och två strykningar. <span class="muted">Illustration.</span></figcaption>
       </figure>
       <figure class="ph ph-a">
-        <img src="images/galleri-fasad-960.webp" srcset="images/galleri-fasad-480.webp 480w, images/galleri-fasad-960.webp 960w" sizes="(min-width: 700px) 50vw, 100vw" width="960" height="650" alt="Målare på stege framför ett tegelhus med vita fönsteromfattningar" loading="lazy">
+        <div class="ph-img"><img src="images/galleri-fasad-960.webp" srcset="images/galleri-fasad-480.webp 480w, images/galleri-fasad-960.webp 960w" sizes="(min-width: 700px) 50vw, 100vw" width="960" height="650" alt="Målare på stege framför ett tegelhus med vita fönsteromfattningar" loading="lazy"></div>
         <figcaption>Fasad och fönsteromfattningar</figcaption>
       </figure>
       <figure class="ph ph-b">
-        <img src="images/galleri-fonster-960.webp" srcset="images/galleri-fonster-480.webp 480w, images/galleri-fonster-960.webp 960w" sizes="(min-width: 1000px) 33vw, 50vw" width="960" height="1280" alt="Målare på stege målar runt ett vitt fönster på en mörk träfasad" loading="lazy">
+        <div class="ph-img"><img src="images/galleri-fonster-960.webp" srcset="images/galleri-fonster-480.webp 480w, images/galleri-fonster-960.webp 960w" sizes="(min-width: 1000px) 33vw, 50vw" width="960" height="1280" alt="Målare på stege målar runt ett vitt fönster på en mörk träfasad" loading="lazy"></div>
         <figcaption>Fönster på träfasad</figcaption>
       </figure>
       <figure class="ph ph-c">
-        <img src="images/galleri-roller-960.webp" srcset="images/galleri-roller-480.webp 480w, images/galleri-roller-960.webp 960w" sizes="(min-width: 1000px) 50vw, (min-width: 700px) 100vw, 50vw" width="960" height="720" alt="Roller som målar en grå vägg vit" loading="lazy">
+        <div class="ph-img"><img src="images/galleri-roller-960.webp" srcset="images/galleri-roller-480.webp 480w, images/galleri-roller-960.webp 960w" sizes="(min-width: 1000px) 50vw, (min-width: 700px) 100vw, 50vw" width="960" height="720" alt="Roller som målar en grå vägg vit" loading="lazy"></div>
         <figcaption>Invändig målning</figcaption>
       </figure>
     </div>
