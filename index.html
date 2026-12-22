@@ -14,12 +14,16 @@
   <meta property="og:locale" content="sv_SE">
   <meta property="og:title" content="Penselverket Måleri – målare i Stockholm">
   <meta property="og:description" content="Kostnadsfritt hembesök, fast pris i skrift och ROT-avdraget direkt på fakturan.">
+  <meta property="og:url" content="https://avwdesign.github.io/penselverket-maleri/">
   <meta property="og:image" content="https://avwdesign.github.io/penselverket-maleri/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Roberts: ladda det som syns först (hero-foto och rubriktypsnitt) innan resten -->
-  <link rel="preload" href="images/hero-1280.jpg" as="image" imagesrcset="images/hero-500.jpg 500w, images/hero-1280.jpg 1280w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
+  <link rel="preload" href="images/hero-1280.webp" as="image" type="image/webp" imagesrcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w" imagesizes="(min-width: 960px) 46vw, 100vw" fetchpriority="high">
   <link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=1">
-  <script src="script.js?v=1" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -28,6 +32,7 @@
     "description": "Konceptprojekt: påhittad målerifirma med exempeluppgifter.",
     "url": "https://avwdesign.github.io/penselverket-maleri/",
     "image": "https://avwdesign.github.io/penselverket-maleri/images/og.jpg",
+    "logo": "https://avwdesign.github.io/penselverket-maleri/images/logo.svg",
     "telephone": "+46701740633",
     "email": "kontakt@penselverket.example",
     "priceRange": "från 750 kr",
@@ -51,7 +56,7 @@
     <nav id="meny" aria-label="Huvudmeny">
       <ul>
         <li><a href="#tjanster">Tjänster &amp; priser</a></li>
-        <li><a href="#jobb">Jobb</a></li>
+        <li><a href="#jobb">Bilder</a></li>
         <li><a href="#om">Om oss</a></li>
         <li><a href="#fragor">Frågor</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
@@ -82,8 +87,7 @@
       </ul>
     </div>
     <figure class="hero-photo">
-      <img src="images/hero-1280.jpg" srcset="images/hero-500.jpg 500w, images/hero-1280.jpg 1280w" sizes="(min-width: 960px) 50vw, 100vw" width="1280" height="981" alt="Två målare i arbetskläder målar en ljus putsfasad, med stege och skyddsduk på marken" fetchpriority="high">
-      <figcaption class="credit">Illustrativt foto: <a href="https://commons.wikimedia.org/wiki/File:Anstreicher_01_(fcm).jpg">Frank C. Müller</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>
+      <img src="images/hero-1280.webp" srcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w" sizes="(min-width: 960px) 46vw, 100vw" width="1280" height="981" alt="Två målare i arbetskläder målar en ljus putsfasad, med stege och skyddsduk på marken" fetchpriority="high">
     </figure>
   </div>
 </section>
@@ -110,37 +114,31 @@
     </div>
     <ul class="price-list">
       <li>
-        <span class="sw" style="--sw:#a4492e" aria-hidden="true"></span>
         <div class="pl-text"><h3>Målning av rum</h3><p>Väggar och tak i ett rum upp till 15&nbsp;m², med spackling av mindre skador.</p></div>
         <p class="pl-price"><strong>från 6&nbsp;900&nbsp;kr</strong><span>per rum</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Målning av rum">Boka hembesök<span class="sr"> för målning av rum</span></a>
       </li>
       <li>
-        <span class="sw" style="--sw:#c9973f" aria-hidden="true"></span>
         <div class="pl-text"><h3>Tapetsering</h3><p>Vi tar ner gammal tapet, gör underarbetet och sätter upp den nya.</p></div>
         <p class="pl-price"><strong>från 7&nbsp;900&nbsp;kr</strong><span>per rum, tapet tillkommer</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Tapetsering">Boka hembesök<span class="sr"> för tapetsering</span></a>
       </li>
       <li>
-        <span class="sw" style="--sw:#8a9a84" aria-hidden="true"></span>
         <div class="pl-text"><h3>Snickerier och dörrar</h3><p>Lister, foder och dörrar slipas, spacklas och lackas.</p></div>
         <p class="pl-price"><strong>från 1&nbsp;200&nbsp;kr</strong><span>per dörr</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Snickerier och dörrar">Boka hembesök<span class="sr"> för snickerier och dörrar</span></a>
       </li>
       <li>
-        <span class="sw" style="--sw:#7f969f" aria-hidden="true"></span>
         <div class="pl-text"><h3>Köksluckor</h3><p>Avfettning, slipning och sprutlackering i den kulör du väljer.</p></div>
         <p class="pl-price"><strong>från 750&nbsp;kr</strong><span>per lucka</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Köksluckor">Boka hembesök<span class="sr"> för köksluckor</span></a>
       </li>
       <li>
-        <span class="sw" style="--sw:#e2c47a" aria-hidden="true"></span>
         <div class="pl-text"><h3>Fasadmålning</h3><p>Tvätt, skrapning och två strykningar på trä- eller putsfasad.</p></div>
         <p class="pl-price"><strong>från 320&nbsp;kr</strong><span>per m² fasad</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Fasadmålning">Boka hembesök<span class="sr"> för fasadmålning</span></a>
       </li>
       <li>
-        <span class="sw" style="--sw:#22303a" aria-hidden="true"></span>
         <div class="pl-text"><h3>Fönsterrenovering</h3><p>Skrapning, ny kitt och linoljefärg på äldre fönster.</p></div>
         <p class="pl-price"><strong>från 3&nbsp;900&nbsp;kr</strong><span>per fönster</span></p>
         <a class="pl-link" href="#boka" data-tjanst="Fönsterrenovering">Boka hembesök<span class="sr"> för fönsterrenovering</span></a>
@@ -155,7 +153,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="jobb-h" class="sec-title">Jobb vi gör</h2>
-      <p>Fotona är illustrativa bilder från Wikimedia Commons och visar inte jobb gjorda av Penselverket. Byt mot egna foton innan sidan används på riktigt.</p>
+      <p>Fotona är illustrativa bilder från Wikimedia Commons och visar inte jobb gjorda av Penselverket. Fotograf och licens står längst ner på sidan.</p>
     </div>
     <div class="work-grid">
       <figure class="ba">
@@ -171,16 +169,16 @@
         <figcaption>Vardagsrum: spackling, slipning och två strykningar. <span class="muted">Illustration.</span></figcaption>
       </figure>
       <figure class="ph ph-a">
-        <img src="images/galleri-fasad.jpg" width="960" height="650" alt="Målare på stege framför ett tegelhus med vita fönsteromfattningar" loading="lazy">
-        <figcaption>Fasad och fönsteromfattningar <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:ZZP_Groep_Leiden_(14490283179).jpg">FaceMePLS</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+        <img src="images/galleri-fasad-960.webp" srcset="images/galleri-fasad-480.webp 480w, images/galleri-fasad-960.webp 960w" sizes="(min-width: 700px) 50vw, 100vw" width="960" height="650" alt="Målare på stege framför ett tegelhus med vita fönsteromfattningar" loading="lazy">
+        <figcaption>Fasad och fönsteromfattningar</figcaption>
       </figure>
       <figure class="ph ph-b">
-        <img src="images/galleri-fonster.jpg" width="960" height="1280" alt="Målare på stege målar runt ett vitt fönster på en mörk träfasad" loading="lazy">
-        <figcaption>Fönster på träfasad <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Painting_around_the_window_-_Mid-City_New_Orleans,_April_2020.jpg">Bart Everson</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+        <img src="images/galleri-fonster-960.webp" srcset="images/galleri-fonster-480.webp 480w, images/galleri-fonster-960.webp 960w" sizes="(min-width: 1000px) 33vw, 50vw" width="960" height="1280" alt="Målare på stege målar runt ett vitt fönster på en mörk träfasad" loading="lazy">
+        <figcaption>Fönster på träfasad</figcaption>
       </figure>
       <figure class="ph ph-c">
-        <img src="images/galleri-roller.jpg" width="960" height="720" alt="Roller som målar en grå vägg vit" loading="lazy">
-        <figcaption>Invändig målning <span class="credit"><a href="https://commons.wikimedia.org/wiki/File:203_365_Painting_the_basement._(35705667550).jpg">David Mulder</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+        <img src="images/galleri-roller-960.webp" srcset="images/galleri-roller-480.webp 480w, images/galleri-roller-960.webp 960w" sizes="(min-width: 1000px) 50vw, (min-width: 700px) 100vw, 50vw" width="960" height="720" alt="Roller som målar en grå vägg vit" loading="lazy">
+        <figcaption>Invändig målning</figcaption>
       </figure>
     </div>
   </div>
@@ -190,8 +188,7 @@
 <section class="about" id="om" aria-labelledby="om-h">
   <div class="wrap about-grid">
     <figure class="about-photo">
-      <img src="images/om.jpg" width="960" height="960" alt="Målare stryker en vägg i ett rum där möbler och golv är täckta med plast" loading="lazy">
-      <figcaption class="credit">Illustrativt foto: <a href="https://commons.wikimedia.org/wiki/File:Heimwerker_-_Maler_(DIY)_01.jpg">Oxfordian Kissuth</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></figcaption>
+      <img src="images/om-960.webp" srcset="images/om-480.webp 480w, images/om-960.webp 960w" sizes="(min-width: 900px) 45vw, 100vw" width="960" height="960" alt="Målare stryker en vägg i ett rum där möbler och golv är täckta med plast" loading="lazy">
     </figure>
     <div class="about-text">
       <h2 id="om-h" class="sec-title">Om oss</h2>
@@ -254,21 +251,21 @@
       <p class="small placeholder">Platshållare: telefon, e-post och adress byts mot firmans riktiga uppgifter.</p>
     </div>
 
-    <form class="book" id="boka" novalidate aria-labelledby="boka-h">
+    <form class="book" id="boka" method="post" novalidate aria-labelledby="boka-h">
       <h3 id="boka-h">Boka kostnadsfritt hembesök</h3>
       <p class="book-intro">Fyll i så ringer vi upp och föreslår en tid.</p>
       <div class="integration" role="note">
         <strong>Kräver koppling innan sidan går live.</strong>
         Formuläret skickar inget ännu. Det behöver kopplas till en e-posttjänst, till exempel Web3Forms, eller till ett bokningssystem.
       </div>
-      <div class="field"><label for="f-namn">Namn</label><input id="f-namn" name="namn" type="text" autocomplete="name" required><span class="err" id="f-namn-err"></span></div>
+      <div class="field"><label for="f-namn">Namn</label><input id="f-namn" aria-describedby="f-namn-err" name="namn" type="text" autocomplete="name" required><span class="err" id="f-namn-err"></span></div>
       <div class="two">
-        <div class="field"><label for="f-tel">Telefon</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" id="f-tel-err"></span></div>
-        <div class="field"><label for="f-post">E-post <span class="opt">(valfritt)</span></label><input id="f-post" name="epost" type="email" autocomplete="email"><span class="err" id="f-post-err"></span></div>
+        <div class="field"><label for="f-tel">Telefon</label><input id="f-tel" aria-describedby="f-tel-err" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" id="f-tel-err"></span></div>
+        <div class="field"><label for="f-post">E-post <span class="opt">(valfritt)</span></label><input id="f-post" aria-describedby="f-post-err" name="epost" type="email" autocomplete="email"><span class="err" id="f-post-err"></span></div>
       </div>
       <div class="two">
         <div class="field"><label for="f-tjanst">Vad gäller det?</label>
-          <select id="f-tjanst" name="tjanst" required>
+          <select id="f-tjanst" name="tjanst" aria-describedby="f-tjanst-err" required>
             <option value="">Välj …</option>
             <option>Målning av rum</option>
             <option>Tapetsering</option>
@@ -278,11 +275,20 @@
             <option>Fönsterrenovering</option>
             <option>Något annat</option>
           </select><span class="err" id="f-tjanst-err"></span></div>
-        <div class="field"><label for="f-ort">Postnummer eller ort</label><input id="f-ort" name="ort" type="text" autocomplete="postal-code" required><span class="err" id="f-ort-err"></span></div>
+        <div class="field"><label for="f-ort">Postnummer</label><input id="f-ort" aria-describedby="f-ort-err" name="postnummer" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="6" required><span class="err" id="f-ort-err"></span></div>
       </div>
+      <div class="field"><label for="f-nar">När vill du ha det gjort? <span class="opt">(valfritt)</span></label>
+        <select id="f-nar" name="nar">
+          <option value="">Välj …</option>
+          <option>Så snart som möjligt</option>
+          <option>Inom en månad</option>
+          <option>Om 1–3 månader</option>
+          <option>Längre fram</option>
+          <option>Vet inte än</option>
+        </select></div>
       <div class="field"><label for="f-msg">Berätta kort om jobbet <span class="opt">(valfritt)</span></label><textarea id="f-msg" name="meddelande" rows="3"></textarea></div>
       <div class="hp" aria-hidden="true"><label for="f-hp">Lämna tomt</label><input id="f-hp" name="botcheck" type="text" tabindex="-1" autocomplete="off"></div>
-      <div class="field"><label class="consent"><input id="f-ok" name="samtycke" type="checkbox" required><span>Jag godkänner att Penselverket sparar mina uppgifter för att kunna svara mig.</span></label><span class="err" id="f-ok-err"></span></div>
+      <div class="field"><label class="consent"><input id="f-ok" aria-describedby="f-ok-err" name="samtycke" type="checkbox" required><span>Jag godkänner att Penselverket sparar mina uppgifter för att kunna svara mig.</span></label><span class="err" id="f-ok-err"></span></div>
       <button class="btn btn-main btn-lg btn-full" type="submit">Skicka förfrågan</button>
       <p class="status" id="f-status" role="status" aria-live="polite"></p>
     </form>
@@ -298,7 +304,7 @@
     </div>
     <nav aria-label="Sidfot">
       <a href="#tjanster">Tjänster &amp; priser</a>
-      <a href="#jobb">Jobb</a>
+      <a href="#jobb">Bilder</a>
       <a href="#om">Om oss</a>
       <a href="#fragor">Frågor</a>
       <a href="#kontakt">Kontakt</a>
@@ -310,7 +316,17 @@
   </div>
   <div class="wrap legal">
     <p>© <span id="year">2026</span> Penselverket Måleri. Konceptprojekt: påhittad firma, alla uppgifter är exempel. <a href="https://avwdesign.github.io/sv/">Byggd av AvW Design</a>.</p>
-    <p>Foton från Wikimedia Commons under Creative Commons-licenser. Fotograf och licens står vid varje bild.</p>
+    <div class="sources">
+      <p>Bildkällor. Illustrativa foton från Wikimedia Commons, inte Penselverkets egna jobb:</p>
+      <ul>
+        <li>Målare vid fasad: <a href="https://commons.wikimedia.org/wiki/File:Anstreicher_01_(fcm).jpg">Frank C. Müller</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Bearbetad: text på tröjan borttagen.</li>
+        <li>Fasad och fönsteromfattningar: <a href="https://commons.wikimedia.org/wiki/File:ZZP_Groep_Leiden_(14490283179).jpg">FaceMePLS</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+        <li>Fönster på träfasad: <a href="https://commons.wikimedia.org/wiki/File:Painting_around_the_window_-_Mid-City_New_Orleans,_April_2020.jpg">Bart Everson</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+        <li>Invändig målning: <a href="https://commons.wikimedia.org/wiki/File:203_365_Painting_the_basement._(35705667550).jpg">David Mulder</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+        <li>Om oss: <a href="https://commons.wikimedia.org/wiki/File:Heimwerker_-_Maler_(DIY)_01.jpg">Oxfordian Kissuth</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      </ul>
+      <p>Före/efter-bilden är en illustration.</p>
+    </div>
   </div>
 </footer>
 

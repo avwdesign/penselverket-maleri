@@ -22,6 +22,10 @@ $$('a', menu).forEach((a) => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
 });
+// Stäng också när man trycker utanför menyn
+document.addEventListener('click', (e) => {
+  if (menu.classList.contains('open') && !menu.contains(e.target) && !menuBtn.contains(e.target)) setMenu(false);
+});
 window.matchMedia('(min-width: 1000px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
 
 /* 2. Sidhuvudet blir mörkt och lite lägre när man lämnat toppen */
@@ -70,7 +74,7 @@ const MSG = {
   telefon: 'Skriv ett telefonnummer vi kan ringa.',
   epost: 'Kontrollera e-postadressen.',
   tjanst: 'Välj vad det gäller.',
-  ort: 'Skriv postnummer eller ort.',
+  ort: 'Skriv ditt postnummer, fem siffror.',
   samtycke: 'Kryssa i rutan så att vi får spara uppgifterna.',
 };
 
@@ -87,7 +91,7 @@ function check(field) {
   if (field.name === 'telefon' && v.replace(/\D/g, '').length < 7) msg = MSG.telefon;
   if (field.name === 'epost' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) msg = MSG.epost;
   if (field.name === 'tjanst' && !v) msg = MSG.tjanst;
-  if (field.name === 'ort' && v.length < 2) msg = MSG.ort;
+  if (field.name === 'postnummer' && v.replace(/\D/g, '').length !== 5) msg = MSG.ort;
   if (field.name === 'samtycke' && !field.checked) msg = MSG.samtycke;
   setError(field, msg);
   return !msg;
