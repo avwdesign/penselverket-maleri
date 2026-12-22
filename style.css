@@ -126,18 +126,20 @@ header.site.scrolled { background: var(--slate); border-bottom-color: #18222a; }
   #meny { margin-left: auto; }
 }
 
-/* ---------- 7. Hero: helbild med kulörremsa ----------
-   Mobil: fotot ljust överst, texten på mörkblå botten under (alltid läsbar).
-   Dator: fotot bakom allt, mörkare bara till vänster där texten står. */
-.hero { position: relative; isolation: isolate; margin-top: calc(-1 * var(--header-h)); padding-top: var(--header-h); background: var(--slate); color: var(--on-dark); }
-.hero-media img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 62% 45%; }
-.hero-body { padding-block: 1.6rem 2.2rem; }
-.hero h1 { font-size: clamp(2.1rem, 5.6vw, 4rem); line-height: 1.08; color: #fff; }
+/* ---------- 7. Hero: helbild med kulörremsa (förslag A) ----------
+   Fotot ligger bakom texten i alla storlekar. Mobil: mörkare nedåt där texten står.
+   Dator: mörkare till vänster där texten står, målaren till höger behåller sina färger. */
+.hero { position: relative; isolation: isolate; display: flex; flex-direction: column; min-height: 620px; margin-top: calc(-1 * var(--header-h)); padding-top: var(--header-h); background: #1b252d; color: var(--on-dark); }
+.hero-media { position: absolute; inset: 0; z-index: -1; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%; }
+.hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22, 30, 37, .5) 0%, rgba(22, 30, 37, .84) 50%, rgba(22, 30, 37, .93) 100%); }
+.hero-body { flex: 1; width: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-block: 2.5rem 2rem; }
+.hero h1 { font-size: clamp(2.1rem, 5.6vw, 4rem); line-height: 1.1; color: #fff; }
 .hero h1 em { font-style: normal; }
 /* Penseldrag bakom ett ord (från förslag C). Används bara på ett ställe. */
 .brush { padding: 0 .28em; margin: 0 -.04em; color: #fff; white-space: nowrap; -webkit-box-decoration-break: clone; box-decoration-break: clone;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cpath d='M10 30C70 14 150 22 238 15s140-6 154 10c4 12 2 30-2 44-56 14-140 8-214 16S40 90 12 78C4 62 4 44 10 30z' fill='%23a4492e'/%3E%3Cpath d='M30 22c80-8 200-10 330-6' stroke='%23b85a3c' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M24 80c90 4 220-2 340-10' stroke='%238f3d25' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
-.hero .lead { margin-top: 1rem; max-width: 34rem; color: #d6dbdf; }
+.hero .lead { margin-top: 1rem; max-width: 34rem; color: #dde1e4; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
 .actions .btn { flex: 1 1 auto; }
 @media (min-width: 700px) { .actions .btn { flex: 0 0 auto; } }
@@ -150,15 +152,13 @@ header.site.scrolled { background: var(--slate); border-bottom-color: #18222a; }
 .hero-strip .s3 { background: var(--sage); }
 .hero-strip .s4 { background: var(--kalk); }
 
-@media (min-width: 960px) {
-  .hero { display: flex; flex-direction: column; min-height: clamp(600px, 88vh, 780px); background: #1b252d; }
-  .hero-media { position: absolute; inset: 0; z-index: -1; }
-  .hero-media img { height: 100%; aspect-ratio: auto; object-position: 70% 40%; }
-  .hero-media::after { content: ""; position: absolute; inset: 0;
+@media (min-width: 800px) {
+  .hero { min-height: clamp(600px, 88vh, 780px); }
+  .hero-media::after {
     background:
       linear-gradient(180deg, rgba(22, 30, 37, .6) 0, rgba(22, 30, 37, 0) 170px),
       linear-gradient(90deg, rgba(22, 30, 37, .9) 0%, rgba(22, 30, 37, .7) 42%, rgba(22, 30, 37, .08) 74%); }
-  .hero-body { flex: 1; width: 100%; display: flex; flex-direction: column; justify-content: center; padding-block: 2.5rem 3rem; }
+  .hero-body { justify-content: center; padding-block: 2.5rem 3rem; }
   .hero h1 { max-width: 17ch; }
   .hero-strip { grid-template-columns: repeat(4, 1fr); }
   .hero-strip li { padding: 1.15rem 1.5rem 1.3rem; font-size: 1.02rem; }
